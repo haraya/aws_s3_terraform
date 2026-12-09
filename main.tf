@@ -3,7 +3,7 @@
 # We define the resource that terraform goes to create and manage
 resource "aws_s3_bucket" "this" {
   # Define the arguments, bucket name
-  bucket_prefix = "${var.project_name}-${var.environment}"
+  bucket_prefix = "${var.project_name}-${var.environment}-"
 }
 
 # Blocking all public access

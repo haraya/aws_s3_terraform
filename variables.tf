@@ -10,8 +10,8 @@ variable "aws_region" {
 variable "project_name" {
   description = "This is my first project using terraform in AWS"
   type        = string
-}
 
+}
 
 # Define variable environment
 variable "environment" {
