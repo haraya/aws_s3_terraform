@@ -2,20 +2,20 @@
 
 # Define variable for region
 variable "aws_region" {
-    description = "Region from AWS where I created the bucket S3"
-    type = string
+  description = "Region from AWS where I created the bucket S3"
+  type        = string
 }
 
 # Define variable project name
 variable "project_name" {
-    description = "This is my first project using terraform in AWS"
-    type = string
+  description = "This is my first project using terraform in AWS"
+  type        = string
 }
 
 
 # Define variable environment
 variable "environment" {
-    description = "dev, pro"
-    type = string
-    default = "dev"
+  description = "dev, pro"
+  type        = string
+  default     = "dev"
 }
