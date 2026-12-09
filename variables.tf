@@ -4,7 +4,6 @@
 variable "aws_region" {
     description = "Region from AWS where I created the bucket S3"
     type = "string"
-    default ="us-east-1"
 }
 
 # Define variable project name
