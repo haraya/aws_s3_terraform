@@ -24,7 +24,6 @@ The idea was to create an S3 bucket in AWS with Terraform, following a learning-
 └── .gitignore
 ```
 
-<img width="235" height="371" alt="Project structure in the editor" src="https://github.com/user-attachments/assets/135002fc-53b5-4e02-b2a4-63224665ad59" />
 
 ## Requirements
 
@@ -84,10 +83,21 @@ After creating the resources, `terraform output` did not display the bucket name
 
 ## Screenshots
 
-<img width="563" height="210" alt="Terraform screenshot 1" src="https://github.com/user-attachments/assets/bed46029-8fbd-4b6c-9ddb-33556347321d" />
+**1. Variable values defined in `terraform.tfvars`: region, project name, and environment.**
 
-<img width="745" height="133" alt="Terraform screenshot 2" src="https://github.com/user-attachments/assets/3a344947-7151-44ec-a41a-6a5fab66cebc" />
+<img width="563" height="210" alt="terraform.tfvars file with region, project name, and environment values" src="https://github.com/user-attachments/assets/bed46029-8fbd-4b6c-9ddb-33556347321d" /> <br><br>
 
-<img width="1079" height="300" alt="Terraform screenshot 3" src="https://github.com/user-attachments/assets/dd708248-729e-4eb3-bb21-757661d572b6" />
 
-<img width="482" height="68" alt="Terraform screenshot 4" src="https://github.com/user-attachments/assets/2500418f-d2b3-4cef-90b5-eaa316138b5b" />
+**2. `terraform appl` created the 3 resources and displayed the bucket name and ARN as outputs.**
+
+<img width="745" height="133" alt="terraform apply output showing bucket name and ARN" src="https://github.com/user-attachments/assets/3a344947-7151-44ec-a41a-6a5fab66cebc" />
+
+<br><br>
+**3. The bucket created by Terraform, as shown in the AWS S3 console.**
+
+<img width="1079" height="300" alt="S3 console showing the bucket created by Terraform" src="https://github.com/user-attachments/assets/dd708248-729e-4eb3-bb21-757661d572b6" />
+<br><br>
+
+**4. `terraform destroy` removed all 3 resources, leaving no infrastructure behind.**
+<img width="515" height="63" alt="image" src="https://github.com/user-attachments/assets/5a577dd7-c45d-4f9e-99e4-81dfcb79e44c" />
+
